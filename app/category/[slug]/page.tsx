@@ -1,8 +1,8 @@
 import { notFound } from "next/navigation";
 import { getCategoryBySlug, getPostsByCategory, categories } from "@/lib/posts";
 import PageHeading from "@/components/PageHeading";
-import FeaturedPostCard from "@/components/FeaturedPostCard";
-import PostRiverItem from "@/components/PostRiverItem";
+import EditorialCard from "@/components/EditorialCard";
+
 import Link from "next/link";
 import { Metadata } from "next";
 
@@ -26,14 +26,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const categoryKeywordsMap: Record<string, string[]> = {
-    tech: ["software engineering", "programming", "technology design", "IT trends", "coding standards", "computer science"],
-    health: ["wellness", "mental health", "physical fitness", "circadian rhythm", "cognitive longevity", "medical updates"],
-    trending: ["viral topics", "current events", "trending news", "latest updates", "popular culture"]
-  };
-  const categorySpecific = categoryKeywordsMap[slug] || [];
-  const keywords = ["did you know", "didyouknow", category.name.toLowerCase(), ...categorySpecific];
-
   const imageUrl = ["health", "tech", "trending"].includes(slug)
     ? `/images/${slug}.webp`
     : "/logo.png";
@@ -41,7 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: category.name,
     description: category.description,
-    keywords: keywords,
+    robots: getPostsByCategory(slug).length ? undefined : { index: false, follow: true },
     alternates: {
       canonical: `https://didyouknow.in/category/${category.slug}`,
     },
@@ -114,14 +106,14 @@ export default async function CategoryPage({ params }: PageProps) {
         <div className="space-y-12">
           {/* Hero treatment for the most recent post */}
           <div className="max-w-4xl mx-auto border-b border-theme-border pb-12">
-            <FeaturedPostCard post={categoryPosts[0]} isLead={true} />
+            <EditorialCard post={categoryPosts[0]} variant="feature" />
           </div>
 
           {/* Grid list layout for the rest */}
           {categoryPosts.length > 1 && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+            <div className="max-w-3xl">
               {categoryPosts.slice(1).map((post) => (
-                <PostRiverItem key={post.slug} post={post} showCategory={false} />
+                <EditorialCard key={post.slug} post={post} variant="compact" />
               ))}
             </div>
           )}

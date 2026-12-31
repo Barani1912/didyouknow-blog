@@ -1,9 +1,8 @@
 import { defineCloudflareConfig } from "@opennextjs/cloudflare";
 
-const config = defineCloudflareConfig({
-});
-
-export default {
-  ...config,
+const config = {
+  ...defineCloudflareConfig({}),
   buildCommand: "next build",
 };
+
+export default config;

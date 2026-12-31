@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import StoryImage from "./StoryImage";
 import { Post, categories } from "@/lib/posts";
 
 interface PostRiverItemProps {
@@ -17,14 +17,7 @@ export default function PostRiverItem({ post, showCategory = true }: PostRiverIt
       {post.image && (
         <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl">
           <Link href={`/blog/${post.slug}`} className="block w-full h-full relative">
-            <Image
-              src={post.image}
-              alt={post.title}
-              fill
-              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-              className="grayscale-image"
-              unoptimized
-            />
+            <StoryImage post={post} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />
           </Link>
           {showCategory && (
             <div className="absolute bottom-3 left-3 z-10 flex gap-2">
@@ -40,11 +33,11 @@ export default function PostRiverItem({ post, showCategory = true }: PostRiverIt
       )}
 
       {/* 2. Title */}
-      <h3 className="text-lg md:text-xl font-sans font-bold leading-snug tracking-tight text-theme-fg line-clamp-3">
+      <h2 className="text-lg md:text-xl font-sans font-bold leading-snug tracking-tight text-theme-fg line-clamp-3">
         <Link href={`/blog/${post.slug}`} className="link-hover">
           {post.title}
         </Link>
-      </h3>
+      </h2>
 
       {/* 3. Description */}
       <p className="text-sm text-theme-muted leading-relaxed line-clamp-3">

@@ -6,7 +6,7 @@ export default function Footer() {
 
   return (
     <footer className="mt-auto border-t border-[#ffffff]/15 bg-[#000000] w-full py-12 transition-colors duration-300">
-      <div className="max-w-full mx-auto px-2 md:px-4 flex flex-col space-y-8">
+      <div className="max-w-[1440px] mx-auto px-4 lg:px-6 flex flex-col space-y-8">
         <div className="flex flex-col md:flex-row md:items-start md:justify-between space-y-6 md:space-y-0">
           {/* Logo and Tagline */}
           <div className="space-y-2 max-w-sm">
@@ -20,7 +20,7 @@ export default function Footer() {
               <span>DIDYOUKNOW</span>
             </Link>
             <p className="text-sm text-[#aaaaaa] leading-relaxed font-sans">
-              An independent, reader-supported publication dedicated to slow journalism, technology, business, and art.
+              World news, technology, public health and local notices.
             </p>
           </div>
 
@@ -39,21 +39,15 @@ export default function Footer() {
                   {category.name}
                 </Link>
               ))}
-              <Link
-                href="/unnoticed"
-                className="text-xs font-sans uppercase font-medium tracking-wider text-[#ffffff] transition-all link-hover w-max"
-              >
-                Unnoticed
-              </Link>
             </nav>
           </div>
 
           {/* Legal navigation */}
           <div className="flex flex-col space-y-3">
             <span className="eyebrow !text-[#ffffff]">
-              Legal
+              Publication
             </span>
-            <nav className="flex flex-col space-y-2">
+            <nav className="grid grid-cols-2 gap-x-8 gap-y-3">
               <Link
                 href="/about"
                 className="text-xs font-sans uppercase font-medium tracking-wider text-[#ffffff] transition-all link-hover w-max"
@@ -90,6 +84,7 @@ export default function Footer() {
               >
                 Disclaimer
               </Link>
+              {[["Editorial policy", "/editorial-policy"], ["Corrections", "/corrections-policy"], ["RSS", "/feed.xml"]].map(([label, href]) => <Link key={href} href={href} className="text-xs uppercase text-[#ffffff] py-1">{label}</Link>)}
               <Link
                 href="/sitemap.xml"
                 className="text-xs font-sans uppercase font-medium tracking-wider text-[#ffffff] transition-all link-hover w-max"

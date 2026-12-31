@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import StoryImage from "./StoryImage";
 import { Post, categories } from "@/lib/posts";
 import CategoryTag from "./CategoryTag";
 import { formatDate } from "@/lib/formatDate";
@@ -15,20 +15,11 @@ export default function FeaturedPostCard({ post, isLead = true }: FeaturedPostCa
 
   if (isLead) {
     return (
-      <article className="group flex flex-col space-y-5">
+      <article className="group grid gap-6 md:grid-cols-2 md:items-center md:gap-10">
         {/* Large Grayscale Image with Hairline Border */}
         {post.image && (
           <Link href={`/blog/${post.slug}`} className="block relative aspect-[16/10] overflow-hidden rounded-xl transition-colors duration-300 w-full">
-            <Image
-              src={post.image}
-              alt={post.title}
-              fill
-              sizes="(max-width: 1024px) 100vw, 60vw"
-              className="grayscale-image"
-              priority
-              fetchPriority="high"
-              unoptimized
-            />
+            <StoryImage post={post} lead sizes="(max-width: 1024px) 100vw, 60vw" />
           </Link>
         )}
 
@@ -42,11 +33,11 @@ export default function FeaturedPostCard({ post, isLead = true }: FeaturedPostCa
           </div>
 
           {/* Larger Title */}
-          <h3 className="text-2xl md:text-3xl lg:text-4xl font-sans font-extrabold leading-tight tracking-tight text-theme-fg">
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-sans font-extrabold leading-tight tracking-tight text-theme-fg">
             <Link href={`/blog/${post.slug}`} className="link-hover">
               {post.title}
             </Link>
-          </h3>
+          </h2>
 
           {/* Excerpt */}
           <p className="text-base text-theme-muted leading-relaxed line-clamp-3">
@@ -72,14 +63,7 @@ export default function FeaturedPostCard({ post, isLead = true }: FeaturedPostCa
     <article className="group flex gap-4 md:gap-6 items-start">
       {post.image && (
         <Link href={`/blog/${post.slug}`} className="block relative w-24 h-24 md:w-32 md:h-32 aspect-square overflow-hidden rounded-xl shrink-0">
-          <Image
-            src={post.image}
-            alt={post.title}
-            fill
-            sizes="(max-width: 768px) 96px, 128px"
-            className="grayscale-image"
-            unoptimized
-          />
+          <StoryImage post={post} sizes="(max-width: 768px) 96px, 128px" />
         </Link>
       )}
       <div className="space-y-2 flex-1 min-w-0">
@@ -92,11 +76,11 @@ export default function FeaturedPostCard({ post, isLead = true }: FeaturedPostCa
         </div>
 
         {/* Title */}
-        <h3 className="text-base md:text-lg font-sans font-bold leading-snug tracking-tight text-theme-fg line-clamp-2">
+        <h2 className="text-base md:text-lg font-sans font-bold leading-snug tracking-tight text-theme-fg line-clamp-2">
           <Link href={`/blog/${post.slug}`} className="link-hover">
             {post.title}
           </Link>
-        </h3>
+        </h2>
 
         {/* Excerpt */}
         <p className="text-xs md:text-sm text-theme-muted leading-relaxed line-clamp-2 hidden sm:block">

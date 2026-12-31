@@ -34,12 +34,12 @@ export default function CookieConsent() {
     <div className="fixed bottom-0 left-0 right-0 z-50 bg-black text-white border-t border-white/20 py-5 px-4 md:px-8">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-4">
         <p className="text-xs md:text-sm font-sans text-white/90 leading-relaxed max-w-3xl">
-          We use cookies to analyze site traffic, personalize content, and serve relevant advertisements. By clicking &quot;Accept,&quot; you consent to our use of cookies as described in our{' '}
+          This site remembers your display preference for this tab. Read our{' '}
           <Link
-            href="/privacy-policy"
+            href="/cookie-policy"
             className="underline underline-offset-4 font-medium hover:text-white/70"
           >
-            Privacy Policy
+            Cookie Policy
           </Link>
           .
         </p>

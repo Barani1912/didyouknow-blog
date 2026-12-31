@@ -1,0 +1,90 @@
+{
+  "mangani-festival": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Karaikal_Ammaiyar_temple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Karaikal_Ammaiyar_temple.JPG",
+    "creator": "Jonas Buchholz (Jbuchholz)",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "captured": "2011-09-16",
+    "caption": "Karaikal Ammaiyar temple, photographed in 2011. Archive photograph of the festival's temple.",
+    "image": "/images/editorial/mangani-festival.webp",
+    "width": 1600
+  },
+  "belarus-prisoner-exchange": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Ukraine_brings_103_soldiers_home_in_latest_prisoner_exchange_with_russia._%2853995023193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Ukraine_brings_103_soldiers_home_in_latest_prisoner_exchange_with_russia._(53995023193).jpg",
+    "creator": "President Of Ukraine from Україна",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "captured": "2024-09-14 13:54",
+    "caption": "Ukrainian servicemen returning in September 2024. Archive photograph from an earlier exchange.",
+    "image": "/images/editorial/belarus-prisoner-exchange.webp",
+    "width": 1600
+  },
+  "turkiye-s400-f35": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/F-35A_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:F-35A_flight.jpg",
+    "creator": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "captured": "2013-05-15 00:44:57",
+    "caption": "US Air Force F-35As over northwest Florida in May 2013. Archive photograph.",
+    "image": "/images/editorial/turkiye-s400-f35.webp",
+    "width": 1600
+  },
+  "gemini-testing-environment": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Googleplex_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ.jpg",
+    "creator": "The Pancake of Heaven!",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2016-07-27 13:50:31",
+    "caption": "Google's headquarters in California. Context photograph.",
+    "image": "/images/editorial/gemini-testing-environment.webp",
+    "width": 1600
+  },
+  "apple-repair-india": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Apple-iPhone-6S-Plus-Inside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple-iPhone-6S-Plus-Inside.jpg",
+    "creator": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "captured": "2019-09-18",
+    "caption": "Inside an iPhone 6s Plus. Archive hardware photograph. Programme eligibility must be checked for each model.",
+    "image": "/images/editorial/apple-repair-india.webp",
+    "width": 1600
+  },
+  "telangana-nipah-investigation": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Nipah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Nipah.jpg",
+    "creator": "CDC/ C. S. Goldsmith, P. E. Rollin",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "captured": "2008-05-22",
+    "caption": "Transmission electron micrograph of Nipah virus. CDC reference image.",
+    "image": "/images/editorial/telangana-nipah-investigation.webp",
+    "width": 700
+  },
+  "urumqi-mers-contact-tracing": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Middle_East_respiratory_syndrome-related_coronavirus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Middle_East_respiratory_syndrome-related_coronavirus.jpg",
+    "creator": "National Institute of Allergy and Infectious Diseases (NIAID), National Institutes of Health (NIH)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "captured": "2012-11-19 08:42:48",
+    "caption": "Colourised electron micrograph of MERS coronavirus, 2012. NIAID reference image.",
+    "image": "/images/editorial/urumqi-mers-contact-tracing.webp",
+    "width": 1200
+  },
+  "karaikal-electoral-roll-2027": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Karaikal_main_road.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Karaikal_main_road.JPG",
+    "creator": "Jonas Buchholz (Jbuchholz)",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "captured": "2011-09-16",
+    "caption": "A street in Karaikal. Archive photograph providing local context.",
+    "image": "/images/editorial/karaikal-electoral-roll-2027.webp",
+    "width": 1280
+  }
+}

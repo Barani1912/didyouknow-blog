@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "DIDYOUKNOW",
     short_name: "DIDYOUKNOW",
-    description: "Ideas, essays, and perspectives on technology, business, and culture.",
+    description: "World news, technology, health and notices from Karaikal.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

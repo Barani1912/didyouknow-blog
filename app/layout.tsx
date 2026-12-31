@@ -23,20 +23,8 @@ export const metadata: Metadata = {
     template: "%s | DIDYOUKNOW",
     default: "DIDYOUKNOW",
   },
-  description: "Ideas, essays, and perspectives on technology, business, and culture.",
-  keywords: [
-    "did you know",
-    "didyouknow",
-    "DIDYOUKNOW",
-    "did you know blog",
-    "tech and health blog",
-    "technology",
-    "health",
-    "trending stories",
-    "slow journalism",
-    "perspectives",
-    "digital minimalism"
-  ],
+  description: "World news, technology, public health and local notices from DIDYOUKNOW.",
+  alternates: { types: { "application/rss+xml": "/feed.xml" } },
   robots: {
     index: true,
     follow: true,
@@ -50,7 +38,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "DIDYOUKNOW",
-    description: "Ideas, essays, and perspectives on technology, business, and culture.",
+    description: "World news, technology, public health and local notices from DIDYOUKNOW.",
     type: "website",
     locale: "en_US",
     siteName: "DIDYOUKNOW",
@@ -66,7 +54,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "DIDYOUKNOW",
-    description: "Ideas, essays, and perspectives on technology, business, and culture.",
+    description: "World news, technology, public health and local notices from DIDYOUKNOW.",
     images: ["/logo.png"],
   },
 };
@@ -78,12 +66,12 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="en-GB"
       className={`${playfair.variable} ${inter.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <head>
-        <meta name="color-scheme" content="light" />
+        <meta name="color-scheme" content="light dark" />
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -105,11 +93,11 @@ export default function RootLayout({
       </head>
       <body className="min-h-full flex flex-col">
         <Header />
-        <main className="flex-1 w-full max-w-full mx-auto px-2 md:px-4 py-8">
+        <main className="site-main flex-1">
           {children}
         </main>
         <Footer />
-        <CookieConsent />
+        {process.env.COOKIE_CONSENT_UI_ENABLED === "true" && <CookieConsent />}
       </body>
     </html>
   );

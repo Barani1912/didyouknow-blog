@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 interface ShareButtonsProps {
   title: string;
@@ -8,13 +8,10 @@ interface ShareButtonsProps {
 }
 
 export default function ShareButtons({ title, slug }: ShareButtonsProps) {
-  const [shareUrl, setShareUrl] = useState("");
+  const shareUrl = "https://didyouknow.in/blog/" + slug;
   const [copied, setCopied] = useState(false);
 
-  useEffect(() => {
-    // Safely get the full URL on the client
-    setShareUrl(window.location.href);
-  }, []);
+
 
   const handleCopyLink = async () => {
     if (!shareUrl) return;
